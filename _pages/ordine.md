@@ -20,7 +20,7 @@ NOTE PER CHI MODIFICA QUESTA PAGINA (la logica e' in assets/js/carrello.js, bloc
 - #nz-o-web e' la trappola antispam: non va mostrato e non va compilato. data-tracker arriva da _config.yml > ordini.tracker (mai scritto qui).
 - I testi del riepilogo laterale (#nz-sum-fiducia) e l'hint del telefono (#nz-o-tel-h) li riscrive il JS in base a fisico/digitale.
 {% endcomment %}
-<div id="nz-ordine-pag" data-tracker="{{ site.ordini.tracker }}">
+<div id="nz-ordine-pag" data-tracker="{{ site.ordini.tracker }}" data-worker="{{ site.contact_endpoint }}">
 <p id="nz-vuoto">Il carrello è vuoto. <a href="{% include shop-url.html k="shop" %}">Vai al negozio</a></p>
 <div id="nz-pieno" hidden>
 <ol class="nz-steps">

@@ -465,6 +465,49 @@
   };
   if (modulo) {
     var tracker = radice.dataset.tracker || "";
+    var worker = radice.dataset.worker || ""; // worker contatti (Cloudflare): se c'e', gli ordini passano da qui con prova ALTCHA invece che dal tracker diretto
+    var invioWorker = function (q) {
+      var sep = worker.indexOf("?") < 0 ? "?" : "&";
+      var hx = function (b) {
+        return Array.prototype.map.call(new Uint8Array(b), function (x) { return ("0" + x.toString(16)).slice(-2); }).join("");
+      };
+      return fetch(worker + sep + "challenge=1")
+        .then(function (r) { return r.json(); })
+        .then(function (c) {
+          if (!c.challenge) throw new Error("altcha");
+          var enc = new TextEncoder();
+          var n = 0;
+          var prova = function () {
+            return crypto.subtle.digest("SHA-256", enc.encode(c.salt + n)).then(function (h) {
+              if (hx(h) === c.challenge) return n;
+              if (++n > c.maxnumber) throw new Error("altcha");
+              return prova();
+            });
+          };
+          return prova().then(function (num) {
+            return btoa(JSON.stringify({ algorithm: c.algorithm, challenge: c.challenge, number: num, salt: c.salt, signature: c.signature }));
+          });
+        })
+        .then(function (tk) {
+          var d = new URLSearchParams({
+            tipo: "ordine",
+            altcha: tk,
+            t: String(t0Ord),
+            sito: location.hostname,
+            pagina: location.pathname,
+            nome: val("nz-o-nome") + " " + val("nz-o-cognome"),
+            email: val("nz-o-email"),
+            tel: val("nz-o-tel"),
+            messaggio: q.get("prodotto"),
+            prezzo: q.get("prezzo"),
+          });
+          return fetch(worker, { method: "POST", body: d });
+        })
+        .then(function (r) { return r.json(); })
+        .then(function (j) {
+          if (j.status !== "ok") throw new Error("worker");
+        });
+    };
     var esitoOrd = document.getElementById("nz-o-esito");
     var inviaOrd = document.getElementById("nz-o-invia");
     var t0Ord = Date.now(); // apertura pagina
@@ -655,7 +698,7 @@
         mostraErrore();
         return;
       }
-      if (!tracker) {
+      if (!tracker && !worker) {
         esitoOrd.className = "nz-esito nz-esito-err";
         esitoOrd.textContent = "Modulo ordini non ancora attivo.";
         esitoOrd.hidden = false;
@@ -675,7 +718,7 @@
         browser: "smoke-test",
         device: sicuro([val("nz-o-email"), val("nz-o-nome") + " " + val("nz-o-cognome"), val("nz-o-tel") || "-"].join(" | ")).slice(0, 700),
       });
-      fetch(tracker + (tracker.indexOf("?") < 0 ? "?" : "&") + q.toString(), { mode: "no-cors" })
+      (worker ? invioWorker(q) : fetch(tracker + (tracker.indexOf("?") < 0 ? "?" : "&") + q.toString(), { mode: "no-cors" }))
         .then(function () {
           setTimeout(mostraErrore, 900); // un attimo di "elaborazione" prima dell'errore
         })
