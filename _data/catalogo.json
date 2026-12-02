@@ -2,12 +2,72 @@
   "_nota": "Catalogo dello shop (serve solo con ecommerce: true in _config.yml). Prezzi in CENTESIMI. Ogni prodotto/categoria ha anche una pagina in _negozio/ (layout negozio-prodotto con pid=<id>, negozio-categoria con cid=<id>). L'id categoria e' riservato. tipo: digitale (niente spedizione) o fisico. visibile:false nasconde senza cancellare. TRADUZIONI: ogni categoria/prodotto puo' avere \"tr\": {\"en\": {\"nome\": \"...\", \"descrizione\": \"...\", \"descrizione_completa\": \"...\"}}; campo mancante = si usa l'italiano.",
   "categorie": [
     {
-      "nome": "Esempio",
-      "id": "esempio",
-      "icona": "🛍️",
+      "nome": "IWS Static: siti statici",
+      "id": "static",
+      "icona": "🌐",
       "tr": {
         "en": {
-          "nome": "Example"
+          "nome": "IWS Static: static websites"
+        }
+      }
+    },
+    {
+      "nome": "IWS Compute: server gestiti",
+      "id": "compute",
+      "icona": "🖥️",
+      "tr": {
+        "en": {
+          "nome": "IWS Compute: managed servers"
+        }
+      }
+    },
+    {
+      "nome": "IWS Backup",
+      "id": "backup",
+      "icona": "💾",
+      "tr": {
+        "en": {
+          "nome": "IWS Backup"
+        }
+      }
+    },
+    {
+      "nome": "IWS Secure: sicurezza",
+      "id": "secure",
+      "icona": "🛡️",
+      "tr": {
+        "en": {
+          "nome": "IWS Secure: security"
+        }
+      }
+    },
+    {
+      "nome": "IWS Migrate: migrazioni",
+      "id": "migrate",
+      "icona": "🚚",
+      "tr": {
+        "en": {
+          "nome": "IWS Migrate: migrations"
+        }
+      }
+    },
+    {
+      "nome": "IWS Data: banche dati e API",
+      "id": "data",
+      "icona": "📊",
+      "tr": {
+        "en": {
+          "nome": "IWS Data: datasets and APIs"
+        }
+      }
+    },
+    {
+      "nome": "IWS Build: su misura",
+      "id": "build",
+      "icona": "🧩",
+      "tr": {
+        "en": {
+          "nome": "IWS Build: custom work"
         }
       }
     }
@@ -15,20 +75,571 @@
   "prodotti": [
     {
       "tipo": "digitale",
-      "id": "prodotto-esempio",
-      "nome": "Prodotto di esempio",
-      "categoria": "esempio",
-      "prezzo_centesimi": 1000,
-      "descrizione": "Descrizione breve del prodotto di esempio.",
-      "descrizione_completa": "Descrizione completa del prodotto.\nOgni riga diventa un paragrafo.",
+      "id": "static-start",
+      "nome": "IWS Static Start",
+      "categoria": "static",
+      "prezzo_centesimi": 290,
+      "descrizione": "Sito di una pagina, veloce e sicuro, con il tuo dominio.",
+      "descrizione_completa": "Sito di una pagina, veloce e sicuro, con il tuo dominio.\nPrezzo: 2,90 EUR/mese.\n1 pagina adattiva a telefono e computer\nDominio collegato e certificato HTTPS\nModulo contatti con email di notifica\nPubblicazione su GitHub Pages o Cloudflare Pages\nFASE DI TEST: puoi preordinare senza pagare ora. Ti ricontattiamo per confermare disponibilita, tempi e condizioni. Prezzi IVA esclusa, indicativi.",
       "immagine": "",
-      "icona": "🛍️",
+      "icona": "🌐",
       "visibile": true,
       "tr": {
         "en": {
-          "nome": "Example product",
-          "descrizione": "Short description of the example product.",
-          "descrizione_completa": "Full description of the product.\nEach line becomes a paragraph."
+          "nome": "IWS Static Start",
+          "descrizione": "One-page fast, secure site on your own domain.",
+          "descrizione_completa": "One-page fast, secure site on your own domain.\nPrice: 2,90 EUR/month.\n1 responsive page\nCustom domain and HTTPS certificate\nContact form with email notification\nPublished on GitHub Pages or Cloudflare Pages\nTEST PHASE: you can pre-order without paying now. We will contact you to confirm availability, timing and terms. Prices exclude VAT and are indicative."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "static-plus",
+      "nome": "IWS Static Plus",
+      "categoria": "static",
+      "prezzo_centesimi": 490,
+      "descrizione": "Sito fino a 10 pagine con blog e due lingue.",
+      "descrizione_completa": "Sito fino a 10 pagine con blog e due lingue.\nPrezzo: 4,90 EUR/mese.\nFino a 10 pagine, blog e italiano + inglese\nUna modifica ai contenuti al mese inclusa\nSitemap, titoli e descrizioni per Google\nModulo contatti con email di notifica\nFASE DI TEST: puoi preordinare senza pagare ora. Ti ricontattiamo per confermare disponibilita, tempi e condizioni. Prezzi IVA esclusa, indicativi.",
+      "immagine": "",
+      "icona": "📄",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "IWS Static Plus",
+          "descrizione": "Up to 10 pages with blog and two languages.",
+          "descrizione_completa": "Up to 10 pages with blog and two languages.\nPrice: 4,90 EUR/month.\nUp to 10 pages, blog, Italian + English\nOne content change per month included\nSitemap, titles and descriptions for Google\nContact form with email notification\nTEST PHASE: you can pre-order without paying now. We will contact you to confirm availability, timing and terms. Prices exclude VAT and are indicative."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "static-pro",
+      "nome": "IWS Static Pro",
+      "categoria": "static",
+      "prezzo_centesimi": 790,
+      "descrizione": "Sito fino a 30 pagine con vetrina prodotti e richiesta ordine.",
+      "descrizione_completa": "Sito fino a 30 pagine con vetrina prodotti e richiesta ordine.\nPrezzo: 7,90 EUR/mese.\nFino a 30 pagine, blog e due lingue\nVetrina prodotti con carrello e ordine via email\nTre modifiche ai contenuti al mese\nSitemap, SEO di base e controllo link\nFASE DI TEST: puoi preordinare senza pagare ora. Ti ricontattiamo per confermare disponibilita, tempi e condizioni. Prezzi IVA esclusa, indicativi.",
+      "immagine": "",
+      "icona": "🚀",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "IWS Static Pro",
+          "descrizione": "Up to 30 pages with product showcase and order requests.",
+          "descrizione_completa": "Up to 30 pages with product showcase and order requests.\nPrice: 7,90 EUR/month.\nUp to 30 pages, blog and two languages\nProduct showcase with cart and order by email\nThree content changes per month\nSitemap, basic SEO and link check\nTEST PHASE: you can pre-order without paying now. We will contact you to confirm availability, timing and terms. Prices exclude VAT and are indicative."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "static-shop",
+      "nome": "IWS Static Shop",
+      "categoria": "static",
+      "prezzo_centesimi": 1490,
+      "descrizione": "Negozio statico con carrello, catalogo e ordini registrati.",
+      "descrizione_completa": "Negozio statico con carrello, catalogo e ordini registrati.\nPrezzo: 14,90 EUR/mese.\nCatalogo prodotti con categorie e prezzi\nCarrello e registrazione degli ordini su foglio\nPagamenti da collegare in una seconda fase\nCinque modifiche al mese\nFASE DI TEST: puoi preordinare senza pagare ora. Ti ricontattiamo per confermare disponibilita, tempi e condizioni. Prezzi IVA esclusa, indicativi.",
+      "immagine": "",
+      "icona": "🛒",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "IWS Static Shop",
+          "descrizione": "Static shop with cart, catalogue and recorded orders.",
+          "descrizione_completa": "Static shop with cart, catalogue and recorded orders.\nPrice: 14,90 EUR/month.\nProduct catalogue with categories and prices\nCart and orders recorded in a sheet\nPayments to be connected in a second phase\nFive changes per month\nTEST PHASE: you can pre-order without paying now. We will contact you to confirm availability, timing and terms. Prices exclude VAT and are indicative."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "static-setup",
+      "nome": "Attivazione sito statico",
+      "categoria": "static",
+      "prezzo_centesimi": 4900,
+      "descrizione": "Impostazione iniziale: repository, tema, colori e logo.",
+      "descrizione_completa": "Impostazione iniziale: repository, tema, colori e logo.\nPrezzo: 49,00 EUR (una tantum).\nRepository creato e configurato\nTema, colori, logo e favicon\nPrima pagina pubblicata\nFASE DI TEST: puoi preordinare senza pagare ora. Ti ricontattiamo per confermare disponibilita, tempi e condizioni. Prezzi IVA esclusa, indicativi.",
+      "immagine": "",
+      "icona": "⚙️",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Static site setup",
+          "descrizione": "Initial setup: repository, theme, colours and logo.",
+          "descrizione_completa": "Initial setup: repository, theme, colours and logo.\nPrice: 49,00 EUR (one-off).\nRepository created and configured\nTheme, colours, logo and favicon\nFirst page published\nTEST PHASE: you can pre-order without paying now. We will contact you to confirm availability, timing and terms. Prices exclude VAT and are indicative."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "static-dominio",
+      "nome": "Collegamento dominio e DNS",
+      "categoria": "static",
+      "prezzo_centesimi": 1900,
+      "descrizione": "Colleghiamo il tuo dominio al sito con HTTPS.",
+      "descrizione_completa": "Colleghiamo il tuo dominio al sito con HTTPS.\nPrezzo: 19,00 EUR (una tantum).\nRecord DNS configurati\nCertificato HTTPS attivo\nControllo finale\nFASE DI TEST: puoi preordinare senza pagare ora. Ti ricontattiamo per confermare disponibilita, tempi e condizioni. Prezzi IVA esclusa, indicativi.",
+      "immagine": "",
+      "icona": "🔗",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Domain and DNS setup",
+          "descrizione": "We connect your domain to the site with HTTPS.",
+          "descrizione_completa": "We connect your domain to the site with HTTPS.\nPrice: 19,00 EUR (one-off).\nDNS records configured\nHTTPS certificate active\nFinal check\nTEST PHASE: you can pre-order without paying now. We will contact you to confirm availability, timing and terms. Prices exclude VAT and are indicative."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "static-wp",
+      "nome": "Da WordPress a sito statico",
+      "categoria": "static",
+      "prezzo_centesimi": 19900,
+      "descrizione": "Convertiamo il tuo sito WordPress in un sito statico veloce.",
+      "descrizione_completa": "Convertiamo il tuo sito WordPress in un sito statico veloce.\nPrezzo: 199,00 EUR (una tantum).\nEsportazione di pagine e articoli\nMantenimento degli indirizzi con reindirizzamenti\nControllo di immagini e link\nFASE DI TEST: puoi preordinare senza pagare ora. Ti ricontattiamo per confermare disponibilita, tempi e condizioni. Prezzi IVA esclusa, indicativi.",
+      "immagine": "",
+      "icona": "🔄",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "WordPress to static site",
+          "descrizione": "We convert your WordPress site into a fast static site.",
+          "descrizione_completa": "We convert your WordPress site into a fast static site.\nPrice: 199,00 EUR (one-off).\nPages and posts exported\nURLs preserved with redirects\nImages and links checked\nTEST PHASE: you can pre-order without paying now. We will contact you to confirm availability, timing and terms. Prices exclude VAT and are indicative."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "vps-s",
+      "nome": "IWS VPS gestito S",
+      "categoria": "compute",
+      "prezzo_centesimi": 3900,
+      "descrizione": "Server virtuale gestito, indicativamente 2 vCPU e 4 GB.",
+      "descrizione_completa": "Server virtuale gestito, indicativamente 2 vCPU e 4 GB.\nPrezzo: 39,00 EUR/mese.\nAggiornamenti di sicurezza e monitoraggio\nBackup base incluso\nFornitore europeo, da definire al lancio\nRisorse indicative, da confermare\nFASE DI TEST: puoi preordinare senza pagare ora. Ti ricontattiamo per confermare disponibilita, tempi e condizioni. Prezzi IVA esclusa, indicativi.",
+      "immagine": "",
+      "icona": "🖥️",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "IWS Managed VPS S",
+          "descrizione": "Managed virtual server, approx. 2 vCPU and 4 GB.",
+          "descrizione_completa": "Managed virtual server, approx. 2 vCPU and 4 GB.\nPrice: 39,00 EUR/month.\nSecurity updates and monitoring\nBasic backup included\nEuropean provider, to be defined at launch\nIndicative resources, to be confirmed\nTEST PHASE: you can pre-order without paying now. We will contact you to confirm availability, timing and terms. Prices exclude VAT and are indicative."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "vps-m",
+      "nome": "IWS VPS gestito M",
+      "categoria": "compute",
+      "prezzo_centesimi": 6900,
+      "descrizione": "Server virtuale gestito, indicativamente 4 vCPU e 8 GB.",
+      "descrizione_completa": "Server virtuale gestito, indicativamente 4 vCPU e 8 GB.\nPrezzo: 69,00 EUR/mese.\nAggiornamenti di sicurezza e monitoraggio\nBackup giornaliero\nFornitore europeo, da definire al lancio\nRisorse indicative, da confermare\nFASE DI TEST: puoi preordinare senza pagare ora. Ti ricontattiamo per confermare disponibilita, tempi e condizioni. Prezzi IVA esclusa, indicativi.",
+      "immagine": "",
+      "icona": "🖥️",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "IWS Managed VPS M",
+          "descrizione": "Managed virtual server, approx. 4 vCPU and 8 GB.",
+          "descrizione_completa": "Managed virtual server, approx. 4 vCPU and 8 GB.\nPrice: 69,00 EUR/month.\nSecurity updates and monitoring\nDaily backup\nEuropean provider, to be defined at launch\nIndicative resources, to be confirmed\nTEST PHASE: you can pre-order without paying now. We will contact you to confirm availability, timing and terms. Prices exclude VAT and are indicative."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "vps-l",
+      "nome": "IWS VPS gestito L",
+      "categoria": "compute",
+      "prezzo_centesimi": 11900,
+      "descrizione": "Server virtuale gestito, indicativamente 8 vCPU e 16 GB.",
+      "descrizione_completa": "Server virtuale gestito, indicativamente 8 vCPU e 16 GB.\nPrezzo: 119,00 EUR/mese.\nAggiornamenti di sicurezza e monitoraggio\nBackup giornaliero con prova di ripristino\nFornitore europeo, da definire al lancio\nRisorse indicative, da confermare\nFASE DI TEST: puoi preordinare senza pagare ora. Ti ricontattiamo per confermare disponibilita, tempi e condizioni. Prezzi IVA esclusa, indicativi.",
+      "immagine": "",
+      "icona": "🖥️",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "IWS Managed VPS L",
+          "descrizione": "Managed virtual server, approx. 8 vCPU and 16 GB.",
+          "descrizione_completa": "Managed virtual server, approx. 8 vCPU and 16 GB.\nPrice: 119,00 EUR/month.\nSecurity updates and monitoring\nDaily backup with restore test\nEuropean provider, to be defined at launch\nIndicative resources, to be confirmed\nTEST PHASE: you can pre-order without paying now. We will contact you to confirm availability, timing and terms. Prices exclude VAT and are indicative."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "db-gestito",
+      "nome": "IWS Database gestito",
+      "categoria": "compute",
+      "prezzo_centesimi": 2900,
+      "descrizione": "Database MySQL o PostgreSQL con backup e monitoraggio.",
+      "descrizione_completa": "Database MySQL o PostgreSQL con backup e monitoraggio.\nPrezzo: 29,00 EUR/mese.\nInstallazione e configurazione\nBackup giornaliero\nAggiornamenti e monitoraggio\nFASE DI TEST: puoi preordinare senza pagare ora. Ti ricontattiamo per confermare disponibilita, tempi e condizioni. Prezzi IVA esclusa, indicativi.",
+      "immagine": "",
+      "icona": "🗄️",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "IWS Managed Database",
+          "descrizione": "MySQL or PostgreSQL database with backup and monitoring.",
+          "descrizione_completa": "MySQL or PostgreSQL database with backup and monitoring.\nPrice: 29,00 EUR/month.\nInstallation and configuration\nDaily backup\nUpdates and monitoring\nTEST PHASE: you can pre-order without paying now. We will contact you to confirm availability, timing and terms. Prices exclude VAT and are indicative."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "monitor",
+      "nome": "IWS Monitor",
+      "categoria": "compute",
+      "prezzo_centesimi": 490,
+      "descrizione": "Controllo del sito ogni 5 minuti con avviso email se non risponde.",
+      "descrizione_completa": "Controllo del sito ogni 5 minuti con avviso email se non risponde.\nPrezzo: 4,90 EUR/mese.\nControllo ogni 5 minuti\nAvviso via email\nPagina di stato semplice\nFASE DI TEST: puoi preordinare senza pagare ora. Ti ricontattiamo per confermare disponibilita, tempi e condizioni. Prezzi IVA esclusa, indicativi.",
+      "immagine": "",
+      "icona": "📡",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "IWS Monitor",
+          "descrizione": "Site check every 5 minutes with email alert if it is down.",
+          "descrizione_completa": "Site check every 5 minutes with email alert if it is down.\nPrice: 4,90 EUR/month.\nCheck every 5 minutes\nEmail alert\nSimple status page\nTEST PHASE: you can pre-order without paying now. We will contact you to confirm availability, timing and terms. Prices exclude VAT and are indicative."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "backup-s",
+      "nome": "IWS Backup S (50 GB)",
+      "categoria": "backup",
+      "prezzo_centesimi": 900,
+      "descrizione": "Copia esterna dei tuoi dati, fino a 50 GB.",
+      "descrizione_completa": "Copia esterna dei tuoi dati, fino a 50 GB.\nPrezzo: 9,00 EUR/mese.\nCopia giornaliera su archivio esterno\nConservazione di 7 giorni\nRipristino su richiesta\nFASE DI TEST: puoi preordinare senza pagare ora. Ti ricontattiamo per confermare disponibilita, tempi e condizioni. Prezzi IVA esclusa, indicativi.",
+      "immagine": "",
+      "icona": "💾",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "IWS Backup S (50 GB)",
+          "descrizione": "Off-site copy of your data, up to 50 GB.",
+          "descrizione_completa": "Off-site copy of your data, up to 50 GB.\nPrice: 9,00 EUR/month.\nDaily copy to external storage\n7-day retention\nRestore on request\nTEST PHASE: you can pre-order without paying now. We will contact you to confirm availability, timing and terms. Prices exclude VAT and are indicative."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "backup-m",
+      "nome": "IWS Backup M (250 GB)",
+      "categoria": "backup",
+      "prezzo_centesimi": 1900,
+      "descrizione": "Copia esterna dei tuoi dati, fino a 250 GB.",
+      "descrizione_completa": "Copia esterna dei tuoi dati, fino a 250 GB.\nPrezzo: 19,00 EUR/mese.\nCopia giornaliera su archivio esterno\nConservazione di 14 giorni\nRipristino su richiesta\nFASE DI TEST: puoi preordinare senza pagare ora. Ti ricontattiamo per confermare disponibilita, tempi e condizioni. Prezzi IVA esclusa, indicativi.",
+      "immagine": "",
+      "icona": "💾",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "IWS Backup M (250 GB)",
+          "descrizione": "Off-site copy of your data, up to 250 GB.",
+          "descrizione_completa": "Off-site copy of your data, up to 250 GB.\nPrice: 19,00 EUR/month.\nDaily copy to external storage\n14-day retention\nRestore on request\nTEST PHASE: you can pre-order without paying now. We will contact you to confirm availability, timing and terms. Prices exclude VAT and are indicative."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "backup-l",
+      "nome": "IWS Backup L (1 TB)",
+      "categoria": "backup",
+      "prezzo_centesimi": 3900,
+      "descrizione": "Copia esterna dei tuoi dati, fino a 1 TB.",
+      "descrizione_completa": "Copia esterna dei tuoi dati, fino a 1 TB.\nPrezzo: 39,00 EUR/mese.\nCopia giornaliera su archivio esterno\nConservazione di 30 giorni\nRipristino su richiesta\nFASE DI TEST: puoi preordinare senza pagare ora. Ti ricontattiamo per confermare disponibilita, tempi e condizioni. Prezzi IVA esclusa, indicativi.",
+      "immagine": "",
+      "icona": "💾",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "IWS Backup L (1 TB)",
+          "descrizione": "Off-site copy of your data, up to 1 TB.",
+          "descrizione_completa": "Off-site copy of your data, up to 1 TB.\nPrice: 39,00 EUR/month.\nDaily copy to external storage\n30-day retention\nRestore on request\nTEST PHASE: you can pre-order without paying now. We will contact you to confirm availability, timing and terms. Prices exclude VAT and are indicative."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "restore-test",
+      "nome": "Prova di ripristino",
+      "categoria": "backup",
+      "prezzo_centesimi": 4900,
+      "descrizione": "Verifichiamo che il tuo backup si ripristini davvero.",
+      "descrizione_completa": "Verifichiamo che il tuo backup si ripristini davvero.\nPrezzo: 49,00 EUR (una tantum).\nRipristino su un server di prova\nRelazione con esito e tempi\nFASE DI TEST: puoi preordinare senza pagare ora. Ti ricontattiamo per confermare disponibilita, tempi e condizioni. Prezzi IVA esclusa, indicativi.",
+      "immagine": "",
+      "icona": "♻️",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Restore test",
+          "descrizione": "We check that your backup really restores.",
+          "descrizione_completa": "We check that your backup really restores.\nPrice: 49,00 EUR (one-off).\nRestore on a test server\nReport with outcome and timing\nTEST PHASE: you can pre-order without paying now. We will contact you to confirm availability, timing and terms. Prices exclude VAT and are indicative."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "audit-vps",
+      "nome": "Audit di sicurezza del server",
+      "categoria": "secure",
+      "prezzo_centesimi": 9900,
+      "descrizione": "Controllo del tuo server con elenco dei problemi trovati.",
+      "descrizione_completa": "Controllo del tuo server con elenco dei problemi trovati.\nPrezzo: 99,00 EUR (una tantum).\nAccessi, porte aperte, aggiornamenti e backup\nRelazione con priorita e correzioni consigliate\nNon e una consulenza legale\nFASE DI TEST: puoi preordinare senza pagare ora. Ti ricontattiamo per confermare disponibilita, tempi e condizioni. Prezzi IVA esclusa, indicativi.",
+      "immagine": "",
+      "icona": "🔍",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Server security audit",
+          "descrizione": "Review of your server with a list of issues found.",
+          "descrizione_completa": "Review of your server with a list of issues found.\nPrice: 99,00 EUR (one-off).\nAccess, open ports, updates and backups\nReport with priorities and suggested fixes\nThis is not legal advice\nTEST PHASE: you can pre-order without paying now. We will contact you to confirm availability, timing and terms. Prices exclude VAT and are indicative."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "hardening",
+      "nome": "Messa in sicurezza del server",
+      "categoria": "secure",
+      "prezzo_centesimi": 14900,
+      "descrizione": "Applichiamo le correzioni di sicurezza essenziali.",
+      "descrizione_completa": "Applichiamo le correzioni di sicurezza essenziali.\nPrezzo: 149,00 EUR (una tantum).\nAccesso con chiavi, firewall, aggiornamenti automatici\nControllo finale e documento delle modifiche\nFASE DI TEST: puoi preordinare senza pagare ora. Ti ricontattiamo per confermare disponibilita, tempi e condizioni. Prezzi IVA esclusa, indicativi.",
+      "immagine": "",
+      "icona": "🔒",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Server hardening",
+          "descrizione": "We apply the essential security fixes.",
+          "descrizione_completa": "We apply the essential security fixes.\nPrice: 149,00 EUR (one-off).\nKey-based access, firewall, automatic updates\nFinal check and change log\nTEST PHASE: you can pre-order without paying now. We will contact you to confirm availability, timing and terms. Prices exclude VAT and are indicative."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "gdpr-check",
+      "nome": "Checklist privacy per il sito",
+      "categoria": "secure",
+      "prezzo_centesimi": 14900,
+      "descrizione": "Controllo tecnico di cookie, form e fornitori, con relazione.",
+      "descrizione_completa": "Controllo tecnico di cookie, form e fornitori, con relazione.\nPrezzo: 149,00 EUR (una tantum).\nCookie, script di terzi e moduli\nElenco dei fornitori e dei trasferimenti dati\nNon e una consulenza legale\nFASE DI TEST: puoi preordinare senza pagare ora. Ti ricontattiamo per confermare disponibilita, tempi e condizioni. Prezzi IVA esclusa, indicativi.",
+      "immagine": "",
+      "icona": "📋",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Website privacy checklist",
+          "descrizione": "Technical check of cookies, forms and vendors, with report.",
+          "descrizione_completa": "Technical check of cookies, forms and vendors, with report.\nPrice: 149,00 EUR (one-off).\nCookies, third-party scripts and forms\nList of vendors and data transfers\nThis is not legal advice\nTEST PHASE: you can pre-order without paying now. We will contact you to confirm availability, timing and terms. Prices exclude VAT and are indicative."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "scan-sito",
+      "nome": "Scansione del sito",
+      "categoria": "secure",
+      "prezzo_centesimi": 4900,
+      "descrizione": "Scansione tecnica con segnalazione dei punti deboli.",
+      "descrizione_completa": "Scansione tecnica con segnalazione dei punti deboli.\nPrezzo: 49,00 EUR (una tantum).\nCertificati, intestazioni di sicurezza, link rotti\nRelazione breve\nFASE DI TEST: puoi preordinare senza pagare ora. Ti ricontattiamo per confermare disponibilita, tempi e condizioni. Prezzi IVA esclusa, indicativi.",
+      "immagine": "",
+      "icona": "🧪",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Website scan",
+          "descrizione": "Technical scan that flags weak points.",
+          "descrizione_completa": "Technical scan that flags weak points.\nPrice: 49,00 EUR (one-off).\nCertificates, security headers, broken links\nShort report\nTEST PHASE: you can pre-order without paying now. We will contact you to confirm availability, timing and terms. Prices exclude VAT and are indicative."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "mig-estero",
+      "nome": "Migrazione da server estero a Italia",
+      "categoria": "migrate",
+      "prezzo_centesimi": 14900,
+      "descrizione": "Spostiamo il tuo sito o servizio su un server in Italia.",
+      "descrizione_completa": "Spostiamo il tuo sito o servizio su un server in Italia.\nPrezzo: 149,00 EUR (una tantum).\nAnalisi di cosa va spostato\nSpostamento e prova\nCambio DNS con interruzione minima\nFASE DI TEST: puoi preordinare senza pagare ora. Ti ricontattiamo per confermare disponibilita, tempi e condizioni. Prezzi IVA esclusa, indicativi.",
+      "immagine": "",
+      "icona": "🚚",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Migration from abroad to Italy",
+          "descrizione": "We move your site or service to a server in Italy.",
+          "descrizione_completa": "We move your site or service to a server in Italy.\nPrice: 149,00 EUR (one-off).\nAnalysis of what must move\nMove and testing\nDNS switch with minimal downtime\nTEST PHASE: you can pre-order without paying now. We will contact you to confirm availability, timing and terms. Prices exclude VAT and are indicative."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "mig-condiviso",
+      "nome": "Migrazione da hosting condiviso",
+      "categoria": "migrate",
+      "prezzo_centesimi": 9900,
+      "descrizione": "Trasferimento di sito, file ed email semplici.",
+      "descrizione_completa": "Trasferimento di sito, file ed email semplici.\nPrezzo: 99,00 EUR (una tantum).\nCopia di file e database\nVerifica del funzionamento\nFASE DI TEST: puoi preordinare senza pagare ora. Ti ricontattiamo per confermare disponibilita, tempi e condizioni. Prezzi IVA esclusa, indicativi.",
+      "immagine": "",
+      "icona": "📦",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Migration from shared hosting",
+          "descrizione": "Transfer of a site, files and simple email.",
+          "descrizione_completa": "Transfer of a site, files and simple email.\nPrice: 99,00 EUR (one-off).\nCopy of files and database\nFunctionality check\nTEST PHASE: you can pre-order without paying now. We will contact you to confirm availability, timing and terms. Prices exclude VAT and are indicative."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "mig-vps",
+      "nome": "Migrazione server completo",
+      "categoria": "migrate",
+      "prezzo_centesimi": 29000,
+      "descrizione": "Spostamento di un server con piu servizi.",
+      "descrizione_completa": "Spostamento di un server con piu servizi.\nPrezzo: 290,00 EUR (una tantum).\nInventario dei servizi\nSpostamento e prova\nPiano di ritorno in caso di problemi\nFASE DI TEST: puoi preordinare senza pagare ora. Ti ricontattiamo per confermare disponibilita, tempi e condizioni. Prezzi IVA esclusa, indicativi.",
+      "immagine": "",
+      "icona": "🧳",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Full server migration",
+          "descrizione": "Moving a server running several services.",
+          "descrizione_completa": "Moving a server running several services.\nPrice: 290,00 EUR (one-off).\nService inventory\nMove and testing\nRollback plan\nTEST PHASE: you can pre-order without paying now. We will contact you to confirm availability, timing and terms. Prices exclude VAT and are indicative."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "data-ipa-csv",
+      "nome": "Elenco enti pubblici (IPA) in CSV",
+      "categoria": "data",
+      "prezzo_centesimi": 1900,
+      "descrizione": "Elenco aggiornato degli enti pubblici con PEC e codici.",
+      "descrizione_completa": "Elenco aggiornato degli enti pubblici con PEC e codici.\nPrezzo: 19,00 EUR (una tantum).\nDati dell'Indice IPA (licenza CC BY 4.0)\nFonte: AgID, da citare\nFormato CSV pronto per Excel\nFASE DI TEST: puoi preordinare senza pagare ora. Ti ricontattiamo per confermare disponibilita, tempi e condizioni. Prezzi IVA esclusa, indicativi.",
+      "immagine": "",
+      "icona": "🏛️",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Public bodies list (IPA) CSV",
+          "descrizione": "Updated list of public bodies with certified email and codes.",
+          "descrizione_completa": "Updated list of public bodies with certified email and codes.\nPrice: 19,00 EUR (one-off).\nData from the IPA index (CC BY 4.0)\nSource: AgID, to be credited\nCSV ready for Excel\nTEST PHASE: you can pre-order without paying now. We will contact you to confirm availability, timing and terms. Prices exclude VAT and are indicative."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "data-api-ipa",
+      "nome": "IWS Data API enti pubblici",
+      "categoria": "data",
+      "prezzo_centesimi": 1900,
+      "descrizione": "Accesso via API ai dati IPA, aggiornati.",
+      "descrizione_completa": "Accesso via API ai dati IPA, aggiornati.\nPrezzo: 19,00 EUR/mese.\nInterrogazione per regione, provincia o codice\nAggiornamento periodico\nServizio in fase di test\nFASE DI TEST: puoi preordinare senza pagare ora. Ti ricontattiamo per confermare disponibilita, tempi e condizioni. Prezzi IVA esclusa, indicativi.",
+      "immagine": "",
+      "icona": "🔌",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "IWS Data API public bodies",
+          "descrizione": "API access to updated IPA data.",
+          "descrizione_completa": "API access to updated IPA data.\nPrice: 19,00 EUR/month.\nQuery by region, province or code\nPeriodic update\nService in test phase\nTEST PHASE: you can pre-order without paying now. We will contact you to confirm availability, timing and terms. Prices exclude VAT and are indicative."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "data-istat",
+      "nome": "Report territoriale da dati ISTAT",
+      "categoria": "data",
+      "prezzo_centesimi": 2900,
+      "descrizione": "Report su un comune o una provincia con dati ufficiali.",
+      "descrizione_completa": "Report su un comune o una provincia con dati ufficiali.\nPrezzo: 29,00 EUR (una tantum).\nDati ISTAT (licenza CC BY 4.0), con fonte\nTabelle e grafici in PDF\nFASE DI TEST: puoi preordinare senza pagare ora. Ti ricontattiamo per confermare disponibilita, tempi e condizioni. Prezzi IVA esclusa, indicativi.",
+      "immagine": "",
+      "icona": "📈",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Territorial report from ISTAT data",
+          "descrizione": "Report on a municipality or province with official data.",
+          "descrizione_completa": "Report on a municipality or province with official data.\nPrice: 29,00 EUR (one-off).\nISTAT data (CC BY 4.0), with source\nTables and charts as PDF\nTEST PHASE: you can pre-order without paying now. We will contact you to confirm availability, timing and terms. Prices exclude VAT and are indicative."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "data-custom",
+      "nome": "Banca dati su misura con API",
+      "categoria": "data",
+      "prezzo_centesimi": 49000,
+      "descrizione": "Raccolta, pulizia e pubblicazione di una banca dati con API.",
+      "descrizione_completa": "Raccolta, pulizia e pubblicazione di una banca dati con API.\nPrezzo: 490,00 EUR (una tantum).\nFonti pubbliche con licenza verificata\nDatabase e API documentata\nPreventivo definitivo dopo l'analisi\nFASE DI TEST: puoi preordinare senza pagare ora. Ti ricontattiamo per confermare disponibilita, tempi e condizioni. Prezzi IVA esclusa, indicativi.",
+      "immagine": "",
+      "icona": "🏗️",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Custom dataset with API",
+          "descrizione": "Collection, cleaning and publishing of a dataset with API.",
+          "descrizione_completa": "Collection, cleaning and publishing of a dataset with API.\nPrice: 490,00 EUR (one-off).\nPublic sources with verified licence\nDatabase and documented API\nFinal quote after analysis\nTEST PHASE: you can pre-order without paying now. We will contact you to confirm availability, timing and terms. Prices exclude VAT and are indicative."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "build-sheets",
+      "nome": "Automazione con Fogli Google",
+      "categoria": "build",
+      "prezzo_centesimi": 19000,
+      "descrizione": "Moduli, fogli e email collegati in automatico.",
+      "descrizione_completa": "Moduli, fogli e email collegati in automatico.\nPrezzo: 190,00 EUR (una tantum).\nRaccolta dati da modulo a foglio\nEmail di notifica automatiche\nFASE DI TEST: puoi preordinare senza pagare ora. Ti ricontattiamo per confermare disponibilita, tempi e condizioni. Prezzi IVA esclusa, indicativi.",
+      "immagine": "",
+      "icona": "📑",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Google Sheets automation",
+          "descrizione": "Forms, sheets and email linked automatically.",
+          "descrizione_completa": "Forms, sheets and email linked automatically.\nPrice: 190,00 EUR (one-off).\nData from form to sheet\nAutomatic notification emails\nTEST PHASE: you can pre-order without paying now. We will contact you to confirm availability, timing and terms. Prices exclude VAT and are indicative."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "build-crm",
+      "nome": "Mini gestionale contatti e ordini",
+      "categoria": "build",
+      "prezzo_centesimi": 29000,
+      "descrizione": "Gestione semplice di contatti e ordini su foglio e sito.",
+      "descrizione_completa": "Gestione semplice di contatti e ordini su foglio e sito.\nPrezzo: 290,00 EUR (una tantum).\nElenco contatti e stato degli ordini\nPannello semplice\nFASE DI TEST: puoi preordinare senza pagare ora. Ti ricontattiamo per confermare disponibilita, tempi e condizioni. Prezzi IVA esclusa, indicativi.",
+      "immagine": "",
+      "icona": "👥",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Mini contacts and orders manager",
+          "descrizione": "Simple management of contacts and orders on sheet and site.",
+          "descrizione_completa": "Simple management of contacts and orders on sheet and site.\nPrice: 290,00 EUR (one-off).\nContact list and order status\nSimple panel\nTEST PHASE: you can pre-order without paying now. We will contact you to confirm availability, timing and terms. Prices exclude VAT and are indicative."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "build-app",
+      "nome": "Web app su misura (da)",
+      "categoria": "build",
+      "prezzo_centesimi": 150000,
+      "descrizione": "Applicazione web su misura: prezzo di partenza, preventivo dopo analisi.",
+      "descrizione_completa": "Applicazione web su misura: prezzo di partenza, preventivo dopo analisi.\nPrezzo: 1500,00 EUR (una tantum).\nAnalisi dei requisiti\nSviluppo a fasi con consegne intermedie\nPreventivo definitivo dopo l'analisi\nFASE DI TEST: puoi preordinare senza pagare ora. Ti ricontattiamo per confermare disponibilita, tempi e condizioni. Prezzi IVA esclusa, indicativi.",
+      "immagine": "",
+      "icona": "🧩",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Custom web app (from)",
+          "descrizione": "Custom web application: starting price, quote after analysis.",
+          "descrizione_completa": "Custom web application: starting price, quote after analysis.\nPrice: 1500,00 EUR (one-off).\nRequirements analysis\nPhased development with interim deliveries\nFinal quote after analysis\nTEST PHASE: you can pre-order without paying now. We will contact you to confirm availability, timing and terms. Prices exclude VAT and are indicative."
         }
       }
     }

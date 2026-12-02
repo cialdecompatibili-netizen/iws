@@ -1,6 +1,30 @@
 [
   {
-    "nome": "esempio",
-    "slug": "esempio"
+    "nome": "static",
+    "slug": "static"
+  },
+  {
+    "nome": "compute",
+    "slug": "compute"
+  },
+  {
+    "nome": "backup",
+    "slug": "backup"
+  },
+  {
+    "nome": "secure",
+    "slug": "secure"
+  },
+  {
+    "nome": "migrate",
+    "slug": "migrate"
+  },
+  {
+    "nome": "data",
+    "slug": "data"
+  },
+  {
+    "nome": "build",
+    "slug": "build"
   }
 ]
