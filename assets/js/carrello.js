@@ -490,16 +490,15 @@
         })
         .then(function (tk) {
           var d = new URLSearchParams({
-            tipo: "ordine",
+            tipo: "contatto-web",
             altcha: tk,
             t: String(t0Ord),
             sito: location.hostname,
             pagina: location.pathname,
             nome: val("nz-o-nome") + " " + val("nz-o-cognome"),
             email: val("nz-o-email"),
-            tel: val("nz-o-tel"),
-            messaggio: q.get("prodotto"),
-            prezzo: q.get("prezzo"),
+            // stesso formato del form contatti (worker gia' online): l'ordine arriva nel foglio come messaggio che inizia con ORDINE
+            messaggio: "ORDINE " + q.get("prodotto") + " | Totale EUR " + q.get("prezzo") + " | Tel " + (val("nz-o-tel") || "-"),
           });
           return fetch(worker, { method: "POST", body: d });
         })
